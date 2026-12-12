@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #172b3a; background: #edf3f2; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 20% 0%, #d9e9e4, transparent 48%), #f4f7f5; }
+.page { display: grid; place-items: center; min-height: 100vh; padding: 28px 18px; }
+.card { width: min(100%, 530px); padding: 46px; background: #fff; border: 1px solid #e3ebe7; border-radius: 20px; box-shadow: 0 24px 70px #183b3214; }
+.eyebrow { color: #558371; font-size: 11px; font-weight: 700; letter-spacing: .14em; margin: 0 0 12px; }
+h1, h2 { font-family: 'Playfair Display', serif; letter-spacing: -.03em; }
+h1 { margin: 0; font-size: 38px; }
+.intro { margin: 10px 0 30px; color: #6c7d7b; }
+form { display: grid; gap: 18px; }
+label { display: grid; gap: 8px; font-size: 13px; font-weight: 600; }
+input { width: 100%; border: 1px solid #dce6e2; border-radius: 9px; padding: 13px 14px; color: #172b3a; font: inherit; background: #fbfcfb; }
+input:focus { outline: 2px solid #8fb8a7; border-color: transparent; }
+.dates { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+button { border: 0; border-radius: 9px; padding: 14px; background: #244f43; color: white; font: 600 15px 'DM Sans', sans-serif; cursor: pointer; transition: background .15s; }
+button:hover { background: #193c32; }
+button:disabled { opacity: .65; cursor: wait; }
+button.cancel { background: transparent; border: 1px solid #dce6e2; color: #36584c; }
+.message { margin-top: 24px; border-radius: 12px; padding: 18px; }
+.error { color: #8d302b; background: #fff1ef; border: 1px solid #f2d3cf; }
+.result { color: #204c40; background: #eff7f2; border: 1px solid #d4e8dc; }
+.result h2 { margin: 0 0 8px; font-size: 24px; }
+.result .eyebrow { margin-bottom: 8px; font-size: 10px; }
+.price { margin: 0; font-size: 25px; font-weight: 700; }
+.price span { color: #72857b; font-size: 13px; font-weight: 400; }
+@media (max-width: 520px) { .card { padding: 30px 22px; } h1 { font-size: 32px; } .dates { gap: 10px; } }
